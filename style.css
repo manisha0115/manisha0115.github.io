@@ -71,3 +71,28 @@ footer b{color:#55d6ff}
 .project-card:hover{border-color:#3e70b5;box-shadow:0 18px 48px #0004}
 @keyframes portfolioFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @media(prefers-reduced-motion:reduce){.gallery img,.store-gallery img{animation:none}}
+
+
+/* Mobile App Developer identity + responsive portrait refinement */
+.name-highlight{display:inline-block;color:#f4f8ff; font-weight:800; background:linear-gradient(100deg,#ffffff 0%,#70b8ff 45%,#55d6ff 75%,#ffffff 100%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:nameShimmer 4s ease-in-out infinite;text-shadow:0 0 24px #55aaff22}
+@keyframes nameShimmer{0%,100%{background-position:0% center;filter:drop-shadow(0 0 0 #55d6ff00)}50%{background-position:100% center;filter:drop-shadow(0 0 10px #55d6ff66)}}
+.profile-frame{border-color:#55aaffaa;box-shadow:0 0 0 7px #4f8cff12,0 24px 75px #000b,0 0 38px #287dff30;animation:portraitFloat 5s ease-in-out infinite}
+.profile-frame img{object-fit:cover;object-position:center 20%}
+@keyframes portraitFloat{0%,100%{transform:rotate(1deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-9px)}}
+.float-chip{box-shadow:0 10px 28px #0008,0 0 22px #397bff22}
+@media(max-width:650px){
+ .hero{min-height:0;height:auto;padding:76px 7% 66px;display:flex;flex-direction:column;align-items:stretch;gap:0;overflow:hidden}
+ .hero-copy{width:100%;max-width:none;z-index:2}
+ .hero h1{font-size:clamp(40px,11vw,54px);line-height:1.08;letter-spacing:-2.5px;overflow-wrap:normal}
+ .intro{max-width:100%;font-size:14px}
+ .hero-art{position:relative;inset:auto;width:min(100%,320px);height:320px;margin:30px auto 0;transform:none;transform-origin:center;opacity:1;flex:0 0 auto}
+ .profile-frame{top:12px;left:50%;width:230px;height:278px;transform:translateX(-50%);border-radius:44% 44% 20px 20px;overflow:hidden}
+ .profile-frame img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+ .orbit-one{width:285px;height:190px;left:18px;top:65px}
+ .orbit-two{width:250px;height:250px;left:35px;top:30px}
+ .chip-a{top:0;right:0}.chip-b{bottom:0;left:0}
+ .hero-meta{margin-top:24px}
+ .scroll-hint{bottom:18px}
+}
+@media(max-width:380px){.hero{padding-left:6%;padding-right:6%}.hero-art{width:100%;height:295px}.profile-frame{width:210px;height:255px}.chip-a,.chip-b{font-size:9px;padding:7px 9px}}
+@media(prefers-reduced-motion:reduce){.name-highlight,.profile-frame{animation:none}}
