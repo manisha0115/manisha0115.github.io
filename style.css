@@ -14,3 +14,23 @@
 .trading-gallery img{width:100%;height:auto;max-height:430px;object-fit:contain;display:block;border-radius:14px;background:#101820;border:1px solid rgba(255,255,255,.10)}
 .store-gallery img{max-width:100%;height:auto;object-fit:contain}
 @media(max-width:760px){.trading-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+
+/* Project galleries and subtle motion */
+html{scroll-behavior:smooth}
+.project-card{transition:transform .45s ease,border-color .45s ease}
+.project-card:hover{transform:translateY(-4px)}
+.gallery img,.store-gallery img{transition:transform .45s ease,box-shadow .45s ease,filter .45s ease}
+.gallery img:hover,.store-gallery img:hover{transform:translateY(-7px) scale(1.025);box-shadow:0 18px 40px #0008;filter:brightness(1.06)}
+.trading-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:center}
+.trading-gallery img{max-height:390px;object-fit:contain;animation:screenFloat 5.5s ease-in-out infinite}
+.trading-gallery img:nth-child(2){animation-delay:.35s}
+.trading-gallery img:nth-child(3){animation-delay:.7s}
+.jwallet-gallery{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:center}
+.jwallet-gallery img{height:310px;max-height:360px;object-fit:contain;background:#0c1220;border:1px solid #3b4c71;border-radius:13px;box-shadow:0 12px 30px #0005}
+.jwallet-project{border-top-color:#34466d}
+.jwallet-project .tag{color:#88aaff}
+.jwallet-project .pills span{border-color:#354c7b}
+@keyframes screenFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(max-width:900px){.jwallet-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.jwallet-gallery img{height:270px}}
+@media(max-width:650px){.jwallet-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.jwallet-gallery img{height:230px}.trading-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.trading-gallery img{max-height:250px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.project-card,.gallery img,.store-gallery img,.trading-gallery img{animation:none;transition:none}}

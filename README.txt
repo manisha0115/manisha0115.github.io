@@ -19,3 +19,4 @@ PUBLISH WITH NETLIFY:
 IMPORTANT:
 Vidyalaya, Vidyalaya LMS and Occucare store screenshots are loaded directly from their Google Play image CDN URLs. They need an internet connection. If a store screenshot changes, replace the image URL in index.html or save a new screenshot under assets/apps and update the img src.
 The trading project uses simulated market data, not live exchange data.
+\n\nUpdated portfolio includes five projects: Trading & Market App, JWallet Lite, Vidyalaya School Management, Vidyalaya LMS, and Occucare. JWallet and trading screenshots are stored under assets/jwallet and assets/trading.\n

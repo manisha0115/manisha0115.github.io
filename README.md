@@ -26,3 +26,4 @@ Open `index.html` in a browser. All image and stylesheet paths are relative, so 
 - `Manisha_Patidar_Resume.pdf` — downloadable resume
 
 The trading app uses simulated market data; it is not connected to a live exchange or broker.
+\n\nUpdated portfolio includes five projects: Trading & Market App, JWallet Lite, Vidyalaya School Management, Vidyalaya LMS, and Occucare. JWallet and trading screenshots are stored under assets/jwallet and assets/trading.\n
